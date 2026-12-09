@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b12">
+  <title>Robox AI | Roblox Game Builder</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="/">Robox<span>.AI</span></a>
+      <p class="side-label">WORKSPACE</p>
+      <div class="nav active">✦ &nbsp; AI Builder</div>
+      <div class="nav">▦ &nbsp; My projects</div>
+      <div class="side-note"><b>CREATOR WORKSPACE</b><p>Turn your ideas into Roblox build plans and Luau scripts.</p></div>
+    </aside>
+    <main>
+      <header><span>Workspace / <b>AI Builder</b></span><span id="status" class="status">Checking connection…</span></header>
+      <section class="intro">
+        <div class="eyebrow">✦ YOUR ROBLOX CREATION STUDIO</div>
+        <h1>Big game idea?<br><em>Let's build it.</em></h1>
+        <p>Describe your game. Robox AI will help plan the gameplay, systems and scripts you need in Roblox Studio.</p>
+      </section>
+      <section class="builder">
+        <div class="card-head"><b><span class="spark">✳</span>What are we building today?</b><small>YOUR WORKSPACE</small></div>
+        <textarea id="prompt" maxlength="10000" placeholder="Example: A co-op horror game where up to 4 players clean monsters out of an abandoned mall. Include upgrades, funny ragdolls and different monster types…"></textarea>
+        <div class="controls"><span>Be as detailed as you like.</span><button id="generate">✦ Generate game plan</button></div>
+      </section>
+      <div id="error" class="error" hidden></div>
+      <section id="output" class="output" hidden>
+        <div class="out-head"><div><small>ROBOX AI OUTPUT</small><h2>Your game blueprint</h2></div><button id="copy" class="secondary">Copy response</button></div>
+        <article id="answer" class="answer"></article>
+      </section>
+      <footer>Robox AI generates plans and scripts for Roblox Studio. It does not automatically edit or publish your Roblox place yet.</footer>
+    </main>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>

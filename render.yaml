@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: robox-ai
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/status
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: OPENROUTER_MODEL
+        value: openrouter/auto
+      - key: OPENROUTER_API_KEY
+        sync: false

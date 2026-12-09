@@ -1,0 +1,8 @@
+{
+  "name": "robox-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Robox AI Roblox game builder",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
