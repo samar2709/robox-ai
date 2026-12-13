@@ -5,7 +5,7 @@ const path = require("node:path");
 const PORT = Number(process.env.PORT || 3000);
 const API_KEY = process.env.OPENROUTER_API_KEY || "";
 const MODEL = process.env.OPENROUTER_MODEL || "openrouter/auto";
-const PUBLIC_DIR = path.join(__dirname, "public");
+const PUBLIC_DIR = __dirname;
 
 const SYSTEM_PROMPT = `You are Robox AI, an expert Roblox game designer and Luau developer.
 Turn the user's idea into a practical Roblox Studio implementation plan.
